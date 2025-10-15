@@ -8,3 +8,6 @@
     margin: 0;
     box-sizing: inherit;
 }
+main {
+    padding: 20px;
+}
